@@ -1,0 +1,16 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+
+# Build output
+x64/
+x86/
+Debug/
+Release/
+
+# vcpkg local install / build cache
+DataPersistance/vcpkg_installed/
+
+# Runtime data (persisted CRUD data, not source)
+data.json
